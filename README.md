@@ -5,8 +5,8 @@
 **Computer engineering student · AI/ML · Backend · WebGL**
 Building toward data engineering and analytics
 
-<a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-30363D?style=for-the-badge" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/dhwanit-bodiwala"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="mailto:dhwnit9@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=for-the-badge" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Ahmedabad%2C%20India-30363D?style=for-the-badge" alt="Location"/>
 
 </div>
